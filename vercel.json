@@ -1,0 +1,60 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about-me",
+      "destination": "/about-me.html"
+    },
+    {
+      "source": "/experiences",
+      "destination": "/experiences.html"
+    },
+    {
+      "source": "/personal-project",
+      "destination": "/personal-project.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/kokasia",
+      "destination": "/kokasia.html"
+    },
+    {
+      "source": "/alfamidi",
+      "destination": "/alfamidi.html"
+    },
+    {
+      "source": "/bnsp",
+      "destination": "/bnsp.html"
+    },
+    {
+      "source": "/summarecon",
+      "destination": "/summarecon.html"
+    },
+    {
+      "source": "/skenaria",
+      "destination": "/skenaria.html"
+    },
+    {
+      "source": "/tatarupa",
+      "destination": "/tatarupa.html"
+    },
+    {
+      "source": "/final",
+      "destination": "/final.html"
+    },
+    {
+      "source": "/branding",
+      "destination": "/branding.html"
+    },
+    {
+      "source": "/logo-design-competition",
+      "destination": "/logo-design-competition.html"
+    }
+  ]
+}
